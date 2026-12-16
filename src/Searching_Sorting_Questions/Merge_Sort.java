@@ -39,7 +39,7 @@ public class Merge_Sort {
                 k++;
             }
 
-            // Copy remaining elements from left half
+            // Copy remaining elements from left haalf
             while (i <= mid) {
                 temp[k] = arr[i];
                 i++;

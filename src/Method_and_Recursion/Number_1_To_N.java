@@ -7,8 +7,6 @@ public class Number_1_To_N {
             if (n == 0) {
                 return;
             }
-
-            // Recursive call
             printNumbers(n - 1);
 
             // Print number
